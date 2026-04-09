@@ -1,0 +1,10 @@
+  h1 {color: red; font-size: 60px; font-family: Arial, Helvetica, sans-serif;}
+    h2 {color: rgb(6, 41, 240); font-size: 40px; font-family: Arial, Helvetica, sans-serif;}
+    h3{color: rgb(73, 67, 7); font-size: 40px;}
+    p{color: brown; font-size: 30px;}
+    li{color: blueviolet; font-size: 35px;}
+    body{background-color: antiquewhite;}
+    header{background-color: burlywood;opacity: 0.7; margin: 40px; border: solid 15px;padding: 10px;}
+    footer{background-color: darkgray;margin: 40px;
+    border: solid 5px;}
+    img {display: block;margin: 0 auto;}
